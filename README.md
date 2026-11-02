@@ -9,8 +9,8 @@
 [![Version](https://img.shields.io/badge/Version-1.6.0-0078D4.svg?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/alarifi/insight-similar-folder-finder/releases/tag/v1.6.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-00a4ef.svg?style=for-the-badge&logo=windows)](https://github.com/alarifi/insight-similar-folder-finder)
 [![Framework](https://img.shields.io/badge/.NET-10.0%20LTS%20WPF-512BD4.svg?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
-[![Safety](https://img.shields.io/badge/Safety-0--Delete%20Guarantee-success.svg?style=for-the-badge)](https://www.insight-ye.com)
-[![Publisher](https://img.shields.io/badge/Publisher-INSIGHT%20Tools-8a2be2.svg?style=for-the-badge)](https://www.insight-ye.com)
+[![Safety](https://img.shields.io/badge/Safety-0--Delete%20Guarantee-success.svg?style=for-the-badge)](https://software.insight-ye.com/)
+[![Publisher](https://img.shields.io/badge/Publisher-INSIGHT%20Tools-8a2be2.svg?style=for-the-badge)](https://software.insight-ye.com/)
 
 <p align="center">
   <b>برنامج احترافي متقدم للبحث عن المجلدات والملفات المكررة والمتشابهة، مدعوم بالذكاء الاصطناعي وخوارزميات المطابقة الإدراكية مع أقصى درجات الأمان وحماية البيانات.</b><br>
@@ -105,7 +105,7 @@ Insight_Similar_Folder_Finder_v1.6.0_Portable.zip (SHA256 in SHA256SUMS.txt)
 ## 🏢 Publisher & Support | المطور والدعم الفني
 
 Developed and published with pride by **INSIGHT Tools**.
-- **Official Website**: [https://www.insight-ye.com](https://www.insight-ye.com)
+- **Official Website**: [https://software.insight-ye.com/](https://software.insight-ye.com/)
 - **Repository**: [alarifi/insight-similar-folder-finder](https://github.com/alarifi/insight-similar-folder-finder)
 - **Feedback & Issues**: Please report any bugs or submit feature suggestions via GitHub Issues.
 
@@ -127,3 +127,11 @@ Have you tried **insight-similar-folder-finder**? Please share an honest 1–5 s
 **[⭐ Rate this app / قيّم البرنامج](https://github.com/alarifi/insight-similar-folder-finder/issues/new?template=rate-your-experience.yml)**
 
 > GitHub sign-in is required. Reviews posted as Issues are public; do not share private information. The GitHub repository Star button is a separate way to show support, not a 1–5 rating.
+
+
+---
+
+### Official Insight Software Website & Support | الموقع الرسمي والدعم
+
+- **Software website | موقع البرامج:** https://software.insight-ye.com/
+- **Technical support | الدعم الفني:** [info@insight-ye.com](mailto:info@insight-ye.com)
