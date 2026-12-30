@@ -4,8 +4,8 @@
   <p><strong>Content-Based Duplicate & Similar Folder Finder (SHA-256, pHash & Audio FFT)</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-similar-folder-finder">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/insight-similar-folder-finder/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -32,8 +32,8 @@ Finds duplicate and near-identical folders even when renamed, without relying so
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [Insight_Similar_Folder_Finder_v1.6.0_Setup.exe](https://github.com/alarifi/insight-similar-folder-finder/releases/download/v1.6.0/Insight_Similar_Folder_Finder_v1.6.0_Setup.exe) | 46.96 MB (49,244,951 bytes) | `a2fd60b2201750b02ea48dd8526c1b5121b88b202f6dd32dde3c3065535492df` |
-| **Portable ZIP** | [Insight_Similar_Folder_Finder_v1.6.0_Portable.zip](https://github.com/alarifi/insight-similar-folder-finder/releases/download/v1.6.0/Insight_Similar_Folder_Finder_v1.6.0_Portable.zip) | 59.81 MB (62,711,552 bytes) | `8a0fe7c2bcd1cadd3119c78d2e7922d9763f21a4dedf0ff1485c5b2114cac1f0` |
+| **Setup Installer** | Insight_Similar_Folder_Finder_v1.6.0_Setup.exe | 46.96 MB (49,244,951 bytes) | `a2fd60b2201750b02ea48dd8526c1b5121b88b202f6dd32dde3c3065535492df` |
+| **Portable ZIP** | Insight_Similar_Folder_Finder_v1.6.0_Portable.zip | 59.81 MB (62,711,552 bytes) | `8a0fe7c2bcd1cadd3119c78d2e7922d9763f21a4dedf0ff1485c5b2114cac1f0` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -59,5 +59,9 @@ SHA-256 detects byte-identical files; pHash detects visually similar images even
 - **Privacy:** All hashing and comparison run locally on your machine.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-similar-folder-finder](https://software.insight-ye.com/software/insight-similar-folder-finder)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/insight-similar-folder-finder/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
